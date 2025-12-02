@@ -8,3 +8,9 @@ UserSettings/
 MemoryCaptures/
 Packages/com.unity.collab-proxy/
 
+# Visual Studio
+.vs/
+*.csproj
+*.sln
+
+
